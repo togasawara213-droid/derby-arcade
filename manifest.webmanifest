@@ -2,7 +2,7 @@
   "name": "ダービーアーケード",
   "short_name": "ダービー",
   "lang": "ja",
-  "description": "メダルで馬券を買って、ナイターのレースを観戦するメダル競馬アーケード",
+  "description": "愛馬を育て、馬券を買い、ジャックポットを狙うメダル競馬アーケード",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
